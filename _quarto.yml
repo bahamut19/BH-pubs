@@ -22,6 +22,13 @@ book:
     - "chapters/BH00013.qmd"
     - "chapters/BH00014.qmd"
     - "chapters/BH00015.qmd"
+    - "chapters/BH00016.qmd"
+    - "chapters/BH00017.qmd"
+    - "chapters/BH00018.qmd"
+    - "chapters/BH00019.qmd"
+    - "chapters/BH00020.qmd"
+    - "chapters/BH00021.qmd"
+    - "chapters/BH00022.qmd"
     - "chapters/BH11924.qmd"
 
 lang: en
