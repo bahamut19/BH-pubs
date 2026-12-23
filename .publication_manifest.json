@@ -1,6 +1,6 @@
 {
   "generator": "Bahaullah_Publication_Script.py",
-  "generated_at_utc": "2026-12-20T21:32:02.849452+00:00",
+  "generated_at_utc": "2026-12-23T20:42:21.702757+00:00",
   "source_directory": "C:\\Users\\joshu\\Documents\\Crimson Ark Media Translation Project\\output",
   "tablets": [
     {
@@ -90,6 +90,26 @@
     {
       "id": "BH00022",
       "source": "C:\\Users\\joshu\\Documents\\Crimson Ark Media Translation Project\\output\\BH00022\\BH00022_pub.qmd"
+    },
+    {
+      "id": "BH00024",
+      "source": "C:\\Users\\joshu\\Documents\\Crimson Ark Media Translation Project\\output\\BH00024\\BH00024_pub.qmd"
+    },
+    {
+      "id": "BH00025",
+      "source": "C:\\Users\\joshu\\Documents\\Crimson Ark Media Translation Project\\output\\BH00025\\BH00025_pub.qmd"
+    },
+    {
+      "id": "BH00026",
+      "source": "C:\\Users\\joshu\\Documents\\Crimson Ark Media Translation Project\\output\\BH00026\\BH00026_pub.qmd"
+    },
+    {
+      "id": "BH00027",
+      "source": "C:\\Users\\joshu\\Documents\\Crimson Ark Media Translation Project\\output\\BH00027\\BH00027_pub.qmd"
+    },
+    {
+      "id": "BH00028",
+      "source": "C:\\Users\\joshu\\Documents\\Crimson Ark Media Translation Project\\output\\BH00028\\BH00028_pub.qmd"
     },
     {
       "id": "BH11924",
